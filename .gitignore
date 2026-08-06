@@ -5,9 +5,7 @@
 /public/storage
 /storage/*.key
 /vendor
-.env
 .env.backup
-.env.production
 Homestead.json
 Homestead.yaml
 auth.json
@@ -15,7 +13,6 @@ npm-debug.log
 yarn-error.log
 /.fleet
 /.idea
-/.vscode
 
 # Claude Code settings
 settings.local.json
@@ -27,5 +24,5 @@ resources.tar
 *.tar
 *.key
 *.pem
-.env
 .env.*.
+config.bat
